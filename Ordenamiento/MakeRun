@@ -1,0 +1,2 @@
+gcc -Wall -Werror  Practica1_B.c -o Practica1_B
+./Practica1_B
